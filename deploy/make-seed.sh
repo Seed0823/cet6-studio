@@ -7,7 +7,7 @@
 #
 # 为什么不用项目里的 sql/*.sql：
 #   1. load_word_data.sql 里的 LOAD DATA 写死了本机绝对路径
-#      （D:/WorkBuddyFiles/task/cet6-build/word_import.tsv），
+#      （形如 ~/cet6-studio/data/word_import.tsv 的本机绝对路径），
 #      在服务器容器里必然找不到文件；
 #   2. 那些脚本只建表、不含词库与文章数据，导完是个空壳；
 #   3. 整库导出一次搞定 17 张表 + 全部内容数据 + 演示账号，
