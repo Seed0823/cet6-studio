@@ -96,7 +96,7 @@
         </el-form>
 
         <div class="demo-hint">
-          演示账号 <code>cuijiabing</code> / <code>123456</code>
+          演示账号 <code>demo</code> / <code>Demo#2026</code>
           <a @click="fillDemo">一键填入</a>
         </div>
 
@@ -153,8 +153,8 @@ function toggle() {
 }
 
 function fillDemo() {
-  form.username = 'cuijiabing'
-  form.password = '123456'
+  form.username = 'demo'
+  form.password = 'Demo#2026'
 }
 
 async function submit() {
